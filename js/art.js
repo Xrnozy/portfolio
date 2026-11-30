@@ -1,0 +1,43 @@
+// Art lives in the shared Google Drive folder, so it is loaded through Drive's resized thumbnail endpoint
+// instead of being copied into the repo. [file id, width, height] measured from the thumbnails.
+window.ART = {
+  design: [
+    ["1ww3HpVUUYW2kDbXwUViKRX2fPOo5OB58", "Ako ay si", 800, 457],
+    ["1aKA5DppJ63Xt7xvCxl349LRq_L6mX8fo", "Exclusive, alternate", 800, 1422],
+    ["1HQUSMOmKHqOV9uy8zfih_L9iRYNJHd73", "Class pic", 800, 631],
+    ["13wsS4xPVi3MbTWNFg4od7yyn2I73A0ya", "Cover page", 800, 1132],
+    ["1L21hFaHV8v3IudU7-qpbnHAUc6CsbLhc", "Exclusive", 800, 1422],
+    ["1EzDx-wEcI0ZkJQRFMOvTdSdNPQHxCiu4", "PE", 800, 450],
+    ["1a94ewJa3bLPmREbf26eCIuyudX1ou_Q-", "Journal", 800, 1422],
+  ],
+  drawing: [
+    ["1iCuNXXKuFUeGXiSYcRpXv7UplmO3P-cc", 800, 1065],
+    ["1hcalwF4NUrMTrOY9ESKOSIq1p5pf3yIW", 800, 601],
+    ["1m0YrzhPUDHLC_zeqVb-41Wn5VUsglOjE", 800, 601],
+    ["136evPM0GwYCy9pnBW00RYJapftGumv6c", 800, 601],
+    ["1Xffkgptix7kawzLl8FG4Rlr4N_Gg3tgU", 800, 601],
+    ["1ZIpgKILwKu3GI4AmCQzqCP0Lvc1sTyae", 800, 601],
+    ["1Ygt-gL-BI7zqUdaEfupwJWHlPv-lX5nT", 800, 1065],
+    ["1ggrVtZAL8orjVH9D0gy_7p5XDnK-epsn", 800, 1065],
+    ["1TYSHX1oEssntvbZHPV4zYWzBNq9PdMVi", 800, 1065],
+    ["1VpwVAWjIFrTdvGgcIsHBZaTW7vGfdIpx", 800, 1065],
+    ["1Q9H8Fz4DoH7GpeZae_kX7i0EtXEwu9MK", 800, 1065],
+    ["12DeIcIwuc8kB6dQKb9xmetNfa1NzCmJz", 800, 1065],
+    ["1F2g61BCbiSGo9Ce9gacpGY46155NyPqc", 800, 1065],
+    ["19yKXiqVAeUveWY7pE6KVYFFTocbAM20d", 800, 1065],
+    ["10tpAYDQtsYHYFuCdW8HY36aINCpquCPs", 800, 1065],
+    ["1Am7aVxkApxWuCNMUYTJQZzhcLnCGQfsG", 800, 1065],
+    ["1ZgIJJPDgzEQHRdtL1obmgCft3Bvo5-Uf", 800, 1016],
+    ["1WuUaOqkh2j4PgQ7p-tBnWohuOOTpZ6hm", 800, 1065],
+    ["1mUsr1UV-DrBtC546EtCA3BNdbYkAiGKs", 800, 1065],
+    ["1ELD6MSurn90h-yp8V5tGZqUyXL1BTreA", 800, 1065],
+    ["1bYn0RJPbLLj50iMQOCiIJOlPIruTcYNg", 800, 1065],
+    ["1LzVtmeItR6KhRPYXd8AKv_VCVs02NhfG", 800, 1065],
+    ["18B2mVnmrAtMQjgo3m1ggkHfi1eE_1Udo", 800, 1065],
+    ["1NCS_UWKsiWF_Mp3H-ltTzJ7cbq4dgCA9", 800, 1065],
+    ["1SQ9F__NVc47HNyMUzrx04TBP79meh-BF", 800, 1065],
+    ["1V9Z3jE6kbwUmaib1lzx29g9oUwpLazbj", 800, 1065],
+    // phone screenshot of a drawing: 4th value zooms in to hide the black frame around it
+    ["1ImRvBcIBkpFlQhH7EnJcAukWniN9D-rD", 625, 484, 128],
+  ],
+};

@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dominic Casinto | Builder of things that see</title>
+  <meta name="description" content="Portfolio of Dominic Casinto (Xrnozy): depth-camera navigation for the blind, offline AI agents, civic platforms and developer tools. Every screenshot is from the real app.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f1f1ee">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dominic Casinto | Builder of things that see">
+  <meta property="og:description" content="Depth-camera navigation for the blind, offline AI agents, civic platforms and developer tools. Every screenshot is from the real app.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='%23ff5a2c'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- the 3D hero is built after the black slices cover the screen; fetch its scripts now, at low priority, so they are ready by then -->
+  <link rel="preload" href="assets/vendor/three.min.js" as="script" fetchpriority="low">
+  <link rel="preload" href="js/gabai-model.js" as="script" fetchpriority="low">
+  <script>history.scrollRestoration = "manual"; scrollTo(0, 0); document.documentElement.classList.add("is-boot");</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#work">Skip to selected work</a>
+
+  <header class="nav">
+    <a class="nav__logo" href="#home" aria-label="Dominic Casinto, home">
+      <span class="nav__name">Dominic</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#home" data-section="home">Home</a>
+      <a href="#work" data-section="work">Work</a>
+      <a href="#skills" data-section="skills">Skills</a>
+      <a href="#art" data-section="art">Art</a>
+      <a href="#contact" data-section="contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <h1 class="sr-only">Dominic Casinto, builder of things that see</h1>
+      <div class="hero__stage">
+        <div class="hero__type" aria-hidden="true">
+          <div class="hero__track">
+            <span>Dominic Casinto</span><span>Dominic Casinto</span><span>Dominic Casinto</span><span>Dominic Casinto</span>
+          </div>
+        </div>
+        <div class="hero__model" id="heroModel" aria-hidden="true"><canvas id="heroCanvas"></canvas></div>
+        <p class="hero__intro" aria-hidden="true">Builder of things that see, listen and act.</p>
+        <div class="hero__foot">
+          <p>Hackathon engineer building <span class="hl">depth cameras</span>, <span class="hl">offline AI agents</span> and <span class="hl">civic tools</span>.</p>
+          <a class="btn" href="#work"><span class="btn__dot" aria-hidden="true"></span>See selected work</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATEMENT -->
+    <section class="statement" aria-label="About">
+      <p class="statement__text">I build software that looks at the world. Cameras that warn a blind person about what is ahead. Agents that run on a phone with no internet.</p>
+      <p class="statement__note">Screens are captured from the running apps or taken from each repo's own docs. Nothing is mocked up.</p>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section class="work" id="work">
+      <header class="sec-head">
+        <h2>Selected Work</h2>
+        <p>10 projects, 2026</p>
+      </header>
+      <div class="panels" id="panels"></div>
+    </section>
+
+    <!-- GABAI IOT 3D DEVICE -->
+    <section class="device" id="device" aria-labelledby="device-title">
+      <div class="device__stage">
+        <canvas class="device__canvas" id="deviceCanvas" role="img" aria-label="3D model of the GabAi IoT device. It starts open, then rotates and closes as you scroll."></canvas>
+        <div class="device__copy">
+          <h2 id="device-title">GabAi IoT, up close</h2>
+          <ol class="device__steps">
+            <li class="on">Open: the back cover is hinged and lifted away. Inside the front shell, a Raspberry Pi is wired through the neck to the camera pods.</li>
+            <li>The flat back cover swings down over the Pi and both cameras.</li>
+            <li>Front: the white eyes sit over the camera lenses, 5.07 cm apart, with a vented face for the Pi.</li>
+          </ol>
+        </div>
+        <button class="device__toggle btn" type="button" hidden><span class="btn__dot" aria-hidden="true"></span><span class="device__label">Open it</span></button>
+      </div>
+      <p class="device__fallback">The 3D model needs WebGL. The device is a Raspberry Pi in a printed tray with two camera pods.</p>
+    </section>
+
+    <!-- GABAI IOT HISTORY -->
+    <section class="story" id="gabai-story" aria-labelledby="story-title">
+      <header class="sec-head">
+        <h2 id="story-title">GabAi IoT, version by version</h2>
+        <p>April to November 2026</p>
+      </header>
+      <p class="story__intro">One idea, rebuilt five times: tell a blind or low-vision person what is in front of them. It began as a phone and a PC server and ended as a Raspberry Pi camera rig.</p>
+
+      <ol class="story__steps">
+        <li class="step">
+          <div class="step__text">
+            <p class="step__when">April to May 2026</p>
+            <h3>LumenGuide</h3>
+            <p>The first version: a phone and a PC server. The server runs object detection, pothole and road segmentation and depth estimation, and streams guidance back to an Android app over WebRTC.</p>
+            <ul class="step__tags"><li>YOLOv8</li><li>Depth Anything v2</li><li>WebRTC</li><li>Android</li></ul>
+          </div>
+          <figure class="step__fig">
+            <img src="assets/img/gabai-v1-lumenguide.jpg" width="1400" height="1400" alt="Pothole and road segmentation predictions from the LumenGuide training run" loading="lazy" decoding="async" style="aspect-ratio:4/3;object-fit:cover">
+            <figcaption>Segmentation predictions from the training run</figcaption>
+          </figure>
+        </li>
+
+        <li class="step">
+          <div class="step__text">
+            <p class="step__when">May 2026</p>
+            <h3>GabAi</h3>
+            <p>A mobile-first assistant built for a hackathon, with navigation, text reading, sign-language and colour modes. Its Directional Safety Field replaced a single collision zone with a five-region risk model.</p>
+            <ul class="step__tags"><li>Directional Safety Field</li><li>Text reading</li><li>ASL</li><li>Colour</li></ul>
+          </div>
+          <div class="step__fig may">
+            <figure class="may__dash">
+              <img src="assets/img/gabai-may-backend.jpg" width="1400" height="875" alt="The original GabAi backend dashboard, connected and receiving the phone's raw camera feed" loading="lazy" decoding="async">
+              <figcaption>The backend dashboard, receiving the phone's stream</figcaption>
+            </figure>
+            <div class="may__phones">
+              <figure><span class="phone"><img src="assets/img/gabai-may-home.jpg" width="540" height="1200" alt="The original GabAi home screen with ASL, colour, navigation and text reader cards" loading="lazy" decoding="async"></span><figcaption>Home</figcaption></figure>
+              <figure><span class="phone"><img src="assets/img/gabai-may-nav.jpg" width="540" height="1200" alt="The original Smart Navigation screen showing Continue ahead" loading="lazy" decoding="async"></span><figcaption>Smart Navigation</figcaption></figure>
+            </div>
+          </div>
+        </li>
+
+        <li class="step">
+          <div class="step__text">
+            <p class="step__when">October 2026</p>
+            <h3>Alalay</h3>
+            <p>An offline voice agent for Android in English and Tagalog, with the language model running on the phone itself. Its perception dashboard replays depth scenes and spoken guidance.</p>
+            <ul class="step__tags"><li>Kotlin</li><li>llama.cpp</li><li>whisper.cpp</li></ul>
+          </div>
+          <figure class="step__fig">
+            <img src="assets/img/alalay-relief.webp" width="1600" height="741" alt="Alalay's dashboard showing a relief view of a depth scene with a stop instruction" loading="lazy" decoding="async">
+            <figcaption>Alalay's perception dashboard</figcaption>
+          </figure>
+        </li>
+
+        <li class="step">
+          <div class="step__text">
+            <p class="step__when">October 2026</p>
+            <h3>GabAi, polished</h3>
+            <p>The phone app and dashboard redesigned together: a mandatory calibration step on the phone, a smoother 3D relief mesh and a navigation planner that only says STOP on live evidence.</p>
+            <ul class="step__tags"><li>Calibration gate</li><li>3D relief</li><li>Design system</li></ul>
+          </div>
+          <div class="step__fig ba">
+            <figure><img src="assets/img/gabai-dash-old.jpg" width="1400" height="648" alt="Early GabAi dashboard in a light theme, with a camera calibration dialog" loading="lazy" decoding="async"><figcaption>Early dashboard</figcaption></figure>
+            <figure><img src="assets/img/gabai-dash-new.jpg" width="1400" height="648" alt="Redesigned GabAi dashboard in a dark theme with a 3D scene" loading="lazy" decoding="async"><figcaption>Redesigned dashboard</figcaption></figure>
+          </div>
+        </li>
+
+        <li class="step step--now">
+          <div class="step__text">
+            <p class="step__when">October to November 2026</p>
+            <h3>GabAi IoT</h3>
+            <p>Off the phone and onto hardware. A Raspberry Pi with two webcams, an IMU and a compass streams to a PC, which measures stereo depth and speaks short warnings. Still tethered, and honest about it.</p>
+            <ul class="step__tags"><li>Raspberry Pi</li><li>Stereo depth</li><li>Visual-inertial mapping</li></ul>
+          </div>
+          <figure class="step__fig">
+            <img src="assets/img/gabai-rr.webp" width="1600" height="900" alt="Rerun replaying a recorded walk with stereo depth, a map and the spoken STOP guidance" loading="lazy" decoding="async">
+            <figcaption>A recorded walk, replayed</figcaption>
+          </figure>
+        </li>
+      </ol>
+
+      <div class="phones">
+        <div class="phones__head">
+          <h3>The phone app, as it runs</h3>
+          <p>Captured from the real Android build. It is designed for blind and low-vision users first, so every screen works without being seen.</p>
+        </div>
+        <ul class="phones__why">
+          <li><b>Voice and touch together.</b> Every action has a voice command, a TalkBack label, and speech or a vibration for every event.</li>
+          <li><b>Two themes.</b> A warm cream and terracotta light theme, and a pure-black dark theme with one blue accent, both following the system setting.</li>
+          <li><b>Asks first.</b> Onboarding asks what you can see, from blurry on one side to little or no vision, with large, colour-coded choices.</li>
+        </ul>
+        <ul class="phones__row">
+          <li><span class="phone"><img src="assets/img/gabai-phone-welcome.jpg" width="540" height="1200" alt="GabAi welcome screen" loading="lazy" decoding="async"></span><span class="phones__cap">Welcome</span></li>
+          <li><span class="phone"><img src="assets/img/gabai-phone-vision.jpg" width="540" height="1200" alt="Onboarding question: What can you see?, with five large choices" loading="lazy" decoding="async"></span><span class="phones__cap">What can you see?</span></li>
+          <li><span class="phone"><img src="assets/img/gabai-phone-home-light.jpg" width="540" height="1200" alt="GabAi home screen in the light theme" loading="lazy" decoding="async"></span><span class="phones__cap">Home, light</span></li>
+          <li><span class="phone"><img src="assets/img/gabai-phone-home-dark.jpg" width="540" height="1200" alt="GabAi home screen in the dark theme" loading="lazy" decoding="async"></span><span class="phones__cap">Home, dark</span></li>
+          <li><span class="phone"><img src="assets/img/gabai-phone-settings.jpg" width="540" height="1200" alt="GabAi settings screen in the dark theme" loading="lazy" decoding="async"></span><span class="phones__cap">Settings</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills" id="skills" aria-labelledby="skills-label">
+      <div class="skills__stage">
+        <p class="skills__label" id="skills-label">Skills <span class="skills__rule" aria-hidden="true"></span></p>
+        <ul class="skills__list">
+          <li>Computer Vision</li>
+          <li>Stereo Depth</li>
+          <li>Offline AI</li>
+          <li>TypeScript</li>
+          <li>Python</li>
+          <li>Kotlin</li>
+          <li>Java</li>
+          <li>C++</li>
+          <li>React and Vite</li>
+          <li>JavaScript</li>
+          <li>Raspberry Pi</li>
+          <li>Android Development</li>
+          <li>Firebase and Supabase</li>
+          <li>Playwright and Vitest</li>
+          <li>Three.js and GSAP</li>
+          <li>Hackathon Prototyping</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ART -->
+    <section class="art" id="art">
+      <header class="sec-head">
+        <h2>Design and Drawing</h2>
+        <p id="artStat"></p>
+      </header>
+      <h3 class="art__label">Graphic design</h3>
+      <div class="reel" id="artReel">
+        <div class="reel__stage">
+          <div class="reel__track" id="artDesign" role="group" aria-label="Graphic design"></div>
+          <div class="reel__bar" aria-hidden="true">
+            <span class="reel__count"><b id="reelNum">01</b> / <span id="reelTot"></span></span>
+            <span class="reel__rule"><i id="reelFill"></i></span>
+          </div>
+        </div>
+      </div>
+      <div class="art__row">
+        <p class="art__hint" id="artHint"></p>
+      </div>
+      <div class="drawstage">
+        <h3 class="art__title">Drawing</h3>
+        <div class="desk" id="artDraw" role="group" aria-label="Drawings. Drag a drawing to move it."></div>
+      </div>
+    </section>
+
+    <!-- TOP 10 PHILIPPINES -->
+    <section class="top10" id="finalist" aria-labelledby="top10-title">
+      <div class="top10__panel">
+        <div class="top10__copy">
+          <h2 id="top10-title" class="top10__title"><span class="top10__num">Top <em>10</em></span>in the Philippines</h2>
+          <p class="top10__lede">Our team, SisigSilog, was named one of the ten national finalist teams from the Philippines in the AI Ready ASEAN Youth Challenge, which ran across 11 ASEAN countries.</p>
+        </div>
+        <a class="top10__shot" href="https://airayouthchallenge.ai/demo" target="_blank" rel="noopener" aria-label="Open the finalists page on airayouthchallenge.ai, where SisigSilog is listed among the ten Philippine teams">
+          <span class="top10__frame">
+            <span class="top10__inner">
+              <img src="assets/img/asean-finalists.jpg" width="1140" height="560" alt="The Philippines finalists on the AI Ready ASEAN Youth Challenge page: ten teams, SisigSilog highlighted" loading="lazy" decoding="async">
+              <span class="top10__ring" aria-hidden="true"></span>
+              <span class="top10__tag" aria-hidden="true">SisigSilog</span>
+            </span>
+          </span>
+          <span class="top10__cap">From airayouthchallenge.ai <i class="ico ico--ne" aria-hidden="true"></i></span>
+        </a>
+        <div class="top10__foot">
+          <dl class="top10__facts">
+            <div><dt>ASEAN countries</dt><dd>11</dd></div>
+            <div><dt>Philippine finalists</dt><dd>10</dd></div>
+            <div><dt>Challenge ran</dt><dd>Jan to May 2026</dd></div>
+          </dl>
+          <div class="top10__cta">
+            <a class="btn" href="https://airayouthchallenge.ai/demo" target="_blank" rel="noopener"><span class="btn__dot" aria-hidden="true"></span>View the finalists</a>
+            <p class="top10__src">Challenge organised by AI Singapore.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HACKATHONS -->
+    <section class="hack" id="hackathons">
+      <header class="sec-head">
+        <h2>Hackathons</h2>
+        <p id="hackStat"></p>
+      </header>
+
+      <div class="hack__grid">
+        <aside class="hack__side" aria-hidden="true">
+          <div class="hack__count">
+            <span class="hack__num" id="hackNum">16</span>
+            <span class="hack__numlabel">entered</span>
+            <svg class="hack__stamp" viewBox="0 0 200 200" focusable="false">
+              <defs><path id="stampPath" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+              <text><textPath href="#stampPath" textLength="486" lengthAdjust="spacing">BUILT, DEMOED AND SHIPPED * BUILT, DEMOED AND SHIPPED * </textPath></text>
+            </svg>
+          </div>
+          <div class="hack__sketches" id="hackSketches"></div>
+        </aside>
+
+        <div class="hack__main">
+          <ol class="awards" id="hackAwards"></ol>
+          <div class="hack__cols">
+            <div>
+              <h3 class="hack__label">Built for hackathons</h3>
+              <ul class="builds" id="hackBuilds"></ul>
+            </div>
+            <div>
+              <h3 class="hack__label">Also entered</h3>
+              <ul class="chips" id="hackRest"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hack__about">
+        <div>
+          <h3 class="hack__label">Education</h3>
+          <p class="hack__strong">University of Makati</p>
+          <p>BS Computer Science, Application Development track. GWA 1.25, Dean's List (3 times), Semester Honors (3 times). Expected graduation 2028.</p>
+        </div>
+        <div>
+          <h3 class="hack__label">Experience</h3>
+          <p class="hack__strong">Verto Network Solutions Inc.</p>
+          <p>March to April 2024, work from home.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARCHIVE -->
+    <section class="arc" id="archive">
+      <header class="sec-head">
+        <h2>Also Published</h2>
+        <p>16 more repositories</p>
+      </header>
+      <ul class="arc__list" id="arcList"></ul>
+    </section>
+  </main>
+
+  <!-- CONTACT -->
+  <footer class="contact" id="contact">
+    <h2>Want to build something together?</h2>
+    <a class="contact__link" href="https://github.com/Xrnozy" target="_blank" rel="noopener">github.com/Xrnozy</a>
+    <div class="contact__row">
+      <p>&copy; 2026 Dominic Casinto</p>
+      <p>HTML, CSS, JavaScript, GSAP</p>
+      <a href="#home" class="contact__top">Back to top</a>
+    </div>
+  </footer>
+
+  <dialog class="case" id="case" aria-labelledby="case-title">
+    <form method="dialog"><button class="case__close" aria-label="Close case study">Close</button></form>
+    <div class="case__body">
+      <p class="case__tag"></p>
+      <h2 id="case-title" class="case__title"></h2>
+      <p class="case__lede"></p>
+      <ul class="case__facts"></ul>
+      <dl class="case__meta"></dl>
+      <a class="btn case__repo" target="_blank" rel="noopener"><span class="btn__dot" aria-hidden="true"></span>View on GitHub</a>
+      <div class="case__gallery"></div>
+    </div>
+  </dialog>
+
+  <dialog class="lb" id="lb" aria-label="Artwork viewer">
+    <form method="dialog"><button class="lb__close" aria-label="Close viewer">Close</button></form>
+    <button class="lb__nav lb__prev" type="button" aria-label="Previous artwork"><i class="ico ico--l" aria-hidden="true"></i></button>
+    <img class="lb__img" alt="">
+    <button class="lb__nav lb__next" type="button" aria-label="Next artwork"><i class="ico ico--r" aria-hidden="true"></i></button>
+    <p class="lb__cap"></p>
+  </dialog>
+
+  <noscript><p style="padding:24px">This portfolio uses JavaScript to list projects. Visit <a href="https://github.com/Xrnozy">github.com/Xrnozy</a> instead.</p></noscript>
+
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/art.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/desk.js" defer></script>
+  <script src="js/device.js" defer></script>
+</body>
+</html>
